@@ -4,114 +4,208 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chess Havoc: every capture is a duel</title>
-<meta name="description" content="Real chess with armoured pieces that fight when they capture. Six sets, six computer levels, lessons, and play with a friend nearby.">
+<meta name="description" content="Real chess with armoured pieces that fight when they capture, and a loser that shatters. Six sets, six computer levels, fourteen lessons, and play with a friend nearby. Free on Google Play, no adverts.">
+<link rel="canonical" href="https://jerinjohnk.github.io/chess-havoc-site/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://jerinjohnk.github.io/chess-havoc-site/">
 <meta property="og:title" content="Chess Havoc: every capture is a duel">
-<meta property="og:description" content="Real chess with armoured pieces that fight when they capture. Six sets, six computer levels, lessons, and play with a friend nearby.">
-<meta property="og:image" content="https://jerinjohnk.github.io/chess-havoc-site/assets/img/hero.jpg">
+<meta property="og:description" content="Real chess with armoured pieces that fight when they capture, and a loser that shatters. Free on Google Play, no adverts.">
+<meta property="og:image" content="https://jerinjohnk.github.io/chess-havoc-site/assets/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0d0b09">
 <link rel="icon" type="image/png" href="assets/img/favicon-64.png">
 <link rel="apple-touch-icon" href="assets/img/logo-256.png">
-<link rel="stylesheet" href="styles.css?v=3">
+<link rel="preload" as="image" href="assets/img/hero-poster.jpg?v=4" fetchpriority="high">
+<link rel="stylesheet" href="styles.css?v=4">
+<script>document.documentElement.className = 'js';</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Chess Havoc",
+  "alternateName": "Chess Havoc: 3D Duel Chess",
+  "description": "Real chess with armoured pieces that fight when they capture, and a loser that shatters.",
+  "url": "https://jerinjohnk.github.io/chess-havoc-site/",
+  "image": "https://jerinjohnk.github.io/chess-havoc-site/assets/img/og.jpg",
+  "genre": ["Board game", "Chess"],
+  "gamePlatform": "Android",
+  "operatingSystem": "Android",
+  "applicationCategory": "GameApplication",
+  "author": { "@type": "Person", "name": "Jerin John K" },
+  "installUrl": "https://play.google.com/store/apps/details?id=com.jerinjohnk.chesshavoc",
+  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+}
+</script>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site-header">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="assets/img/logo.svg?v=3" alt="" width="30" height="30">Chess Havoc</a>
+    <a class="brand" href="index.html"><img src="assets/img/logo.svg?v=4" alt="" width="30" height="30">Chess Havoc</a>
     <nav class="site-nav" aria-label="Main">
-      <a href="index.html" aria-current="page">Home</a>
+      <a href="#duel">The duel</a>
+      <a href="#sets">Sets</a>
+      <a href="#features">Features</a>
       <a href="support.html">Support</a>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
     </nav>
+    <a class="btn btn-gold btn-small" href="https://play.google.com/store/apps/details?id=com.jerinjohnk.chesshavoc" rel="noopener">Get the game</a>
   </div>
 </header>
-<main>
+
+<main id="main">
 <section class="hero">
-  <div class="wrap">
-    <img class="shield" src="assets/img/logo-256.png?v=3" alt="Chess Havoc logo: a cracked shield with a chess knight" width="128" height="128">
+  <div class="hero-media" aria-hidden="true">
+    <img src="assets/img/hero-poster.jpg?v=4" alt="" width="1600" height="900">
+    <video muted loop playsinline preload="none" data-src="assets/video/hero-loop.mp4?v=4" width="1280" height="720"></video>
+  </div>
+  <div class="wrap hero-body">
+    <img class="shield" src="assets/img/logo-256.png?v=4" alt="Chess Havoc logo: a cracked shield with a chess knight" width="120" height="120">
     <h1>Chess Havoc</h1>
     <p class="tagline">Every capture is a duel</p>
-    <p class="lede">Real chess with armoured pieces. When one takes another they fight, and the loser shatters across the board.</p>
-    <div class="badges">
-      <span class="badge" aria-disabled="true"><small>Coming soon</small>Google Play</span>
-      <span class="badge" aria-disabled="true"><small>Coming soon</small>App Store</span>
+    <p class="lede">Real chess with armoured pieces. When one takes another they fight it out on the board, and the loser shatters.</p>
+    <div class="cta">
+      <a class="btn btn-gold btn-store" href="https://play.google.com/store/apps/details?id=com.jerinjohnk.chesshavoc" rel="noopener">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14.2-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg>
+        <span><small>Get it on</small>Google Play</span>
+      </a>
+      <a class="btn btn-ghost" href="#trailer">Watch the trailer</a>
     </div>
+    <p class="hero-note">Free to play <span aria-hidden="true">·</span> No adverts <span aria-hidden="true">·</span> Plays offline</p>
   </div>
 </section>
 
-<section class="duel">
+<section class="fair" id="fair" aria-label="Fair by design">
   <div class="wrap">
-    <h2>Captures you can watch</h2>
-    <p class="section-intro">Each piece carries its own weapon and strikes with it. Stone crumbles, wood splinters, glass bursts and metal comes apart at the joints. Prefer a quiet game? Shorten the duels or switch them off.</p>
-    <figure>
-      <img src="assets/img/duel-strip.jpg?v=3" alt="Three frames of a capture: a pawn strikes, and the piece it takes breaks apart in a burst of fragments" loading="lazy" width="999" height="400">
-      <figcaption>A capture in the Caldera set.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<section>
-  <div class="wrap">
-    <h2>What is in the game</h2>
-    <ul class="features">
-      <li><h3>The full rules</h3><p>Castling, en passant, promotion, check and mate, and every kind of draw. Clocks with increments if you want them.</p></li>
-      <li><h3>Six computer levels</h3><p>From Novice to Master, with hints and take-backs while you learn.</p></li>
-      <li><h3>Two players, one phone</h3><p>Sit side by side or across the table. In opposite seating each player gets their own controls, facing them.</p></li>
-      <li><h3>Play a friend nearby</h3><p>Host a game on your Wi-Fi and share a six-character code. Android phones can also find games on the same network.</p></li>
-      <li><h3>Fourteen lessons</h3><p>Learn how each piece moves and captures, one short lesson at a time.</p></li>
-      <li><h3>Review your games</h3><p>Every game is kept in your history. Replay it move by move and see where it turned.</p></li>
-      <li><h3>Pieces you can read</h3><p>Symbol labels above the figures and a flat overhead view, for small screens and fast play.</p></li>
-      <li><h3>Yours to tune</h3><p>Separate volumes for ambience, breaking and music, a left-handed layout, reduced motion and colour-blind markers.</p></li>
+    <ul>
+      <li><strong>No adverts</strong><span>Not one, anywhere in the game.</span></li>
+      <li><strong>No subscriptions</strong><span>Extra sets are bought once and kept.</span></li>
+      <li><strong>All of chess is free</strong><span>Every mode, level and lesson.</span></li>
+      <li><strong>Plays offline</strong><span>No account and no sign-in.</span></li>
     </ul>
   </div>
 </section>
 
-<section>
+<section class="duel" id="duel">
   <div class="wrap">
-    <h2>Six sets, six rooms</h2>
-    <p class="section-intro">Every set has its own material, its own room and its own way of breaking. Two come with the game. The others are one-time purchases. There are no adverts and no subscriptions.</p>
+    <p class="eyebrow reveal">The duel</p>
+    <h2 class="reveal">Captures you can watch</h2>
+    <p class="section-intro reveal">Every piece carries its own weapon and strikes with it. The capturing piece always wins: the duel is the reward for a good move, never a roll of the dice.</p>
+    <ol class="steps">
+      <li class="reveal">
+        <img src="assets/img/capture-1.jpg?v=4" alt="A bishop in a blue robe steps up to a dark knight on a moonlit board" loading="lazy" width="800" height="600">
+        <div><span class="num">I</span><h3>The move</h3><p>Play a capture and the camera moves in as your piece squares up to its target.</p></div>
+      </li>
+      <li class="reveal">
+        <img src="assets/img/capture-2.jpg?v=4" alt="The bishop swings its mace into the knight, which starts to break" loading="lazy" width="800" height="600">
+        <div><span class="num">II</span><h3>The strike</h3><p>Each kind of piece attacks in its own way, with the weapon it carries.</p></div>
+      </li>
+      <li class="reveal">
+        <img src="assets/img/capture-3.jpg?v=4" alt="The knight and its horse fly apart in pieces across the board" loading="lazy" width="800" height="600">
+        <div><span class="num">III</span><h3>The shatter</h3><p>The loser breaks apart the way its material would, and the pieces scatter over the squares.</p></div>
+      </li>
+    </ol>
+    <p class="aside reveal">Prefer a quiet game? Shorten the duels, keep only the break, or switch them off in Settings.</p>
+  </div>
+</section>
+
+<section class="trailer" id="trailer">
+  <div class="wrap">
+    <p class="eyebrow reveal">Trailer</p>
+    <h2 class="reveal">See it in motion</h2>
+    <div class="player reveal">
+      <video controls playsinline preload="none" poster="assets/img/trailer-poster.jpg?v=4" width="1280" height="720">
+        <source src="assets/video/trailer-720p.mp4?v=4" type="video/mp4">
+        Your browser cannot play this video. <a href="assets/video/trailer-720p.mp4?v=4">Download the trailer</a>.
+      </video>
+    </div>
+    <p class="aside reveal">34 seconds. All of it is the game running, with the game's own sound.</p>
+  </div>
+</section>
+
+<section class="sets-section" id="sets">
+  <div class="wrap">
+    <p class="eyebrow reveal">Sets</p>
+    <h2 class="reveal">Six sets, six ways to break</h2>
+    <p class="section-intro reveal">Each set has its own material, its own board and room, and its own way of breaking. Two come with the game. The others are one-time purchases, and you can look at any of them in the Gallery before you buy.</p>
     <div class="sets">
-      <figure class="set">
-        <img src="assets/img/set-castle-hall.jpg?v=3" alt="The Castle Hall board with stone pieces set up for a game" loading="lazy" width="333" height="330">
-        <figcaption><span class="tag">Included</span><strong>Castle Hall</strong><span>Stone</span></figcaption>
+      <figure class="set reveal">
+        <img src="assets/img/set-castle-hall.jpg?v=4" alt="The Castle Hall board with stone pieces set up for a game" loading="lazy" width="333" height="330">
+        <figcaption><span class="tag tag-free">Included</span><strong>Castle Hall</strong><span class="mat">Stone</span><span class="how">Cracks and crumbles.</span></figcaption>
       </figure>
-      <figure class="set">
-        <img src="assets/img/set-scholars-study.jpg?v=3" alt="The Scholar's Study board with wood pieces set up for a game" loading="lazy" width="333" height="330">
-        <figcaption><span class="tag">Included</span><strong>Scholar's Study</strong><span>Wood</span></figcaption>
+      <figure class="set reveal">
+        <img src="assets/img/set-scholars-study.jpg?v=4" alt="The Scholar's Study board with wood pieces set up for a game" loading="lazy" width="333" height="330">
+        <figcaption><span class="tag tag-free">Included</span><strong>Scholar's Study</strong><span class="mat">Wood</span><span class="how">Splinters.</span></figcaption>
       </figure>
-      <figure class="set">
-        <img src="assets/img/set-palace-garden.jpg?v=3" alt="The Palace Garden board with ceramic pieces set up for a game" loading="lazy" width="333" height="330">
-        <figcaption><span class="tag">Launch Collection</span><strong>Palace Garden</strong><span>Ceramic</span></figcaption>
+      <figure class="set reveal">
+        <img src="assets/img/set-palace-garden.jpg?v=4" alt="The Palace Garden board with ceramic pieces set up for a game" loading="lazy" width="333" height="330">
+        <figcaption><span class="tag">Launch Collection</span><strong>Palace Garden</strong><span class="mat">Ceramic</span><span class="how">Breaks into shards.</span></figcaption>
       </figure>
-      <figure class="set">
-        <img src="assets/img/set-moonlit-conservatory.jpg?v=3" alt="The Moonlit Conservatory board with glass pieces set up for a game" loading="lazy" width="333" height="330">
-        <figcaption><span class="tag">Launch Collection</span><strong>Moonlit Conservatory</strong><span>Glass</span></figcaption>
+      <figure class="set reveal">
+        <img src="assets/img/set-moonlit-conservatory.jpg?v=4" alt="The Moonlit Conservatory board with glass pieces set up for a game" loading="lazy" width="333" height="330">
+        <figcaption><span class="tag">Launch Collection</span><strong>Moonlit Conservatory</strong><span class="mat">Glass</span><span class="how">Bursts.</span></figcaption>
       </figure>
-      <figure class="set">
-        <img src="assets/img/set-royal-forge.jpg?v=3" alt="The Royal Forge board with metal pieces set up for a game" loading="lazy" width="333" height="330">
-        <figcaption><span class="tag">Launch Collection</span><strong>Royal Forge</strong><span>Metal</span></figcaption>
+      <figure class="set reveal">
+        <img src="assets/img/set-royal-forge.jpg?v=4" alt="The Royal Forge board with metal pieces set up for a game" loading="lazy" width="333" height="330">
+        <figcaption><span class="tag">Launch Collection</span><strong>Royal Forge</strong><span class="mat">Metal</span><span class="how">Comes apart at the joints.</span></figcaption>
       </figure>
-      <figure class="set">
-        <img src="assets/img/set-caldera.jpg?v=3" alt="The Caldera board with obsidian pieces set up for a game" loading="lazy" width="333" height="330">
-        <figcaption><span class="tag">Signature set</span><strong>Caldera</strong><span>Obsidian</span></figcaption>
+      <figure class="set reveal">
+        <img src="assets/img/set-caldera.jpg?v=4" alt="The Caldera board with obsidian pieces set up for a game" loading="lazy" width="333" height="330">
+        <figcaption><span class="tag tag-sig">Signature set</span><strong>Caldera</strong><span class="mat">Obsidian and ember</span><span class="how">Breaks in a shower of sparks.</span></figcaption>
       </figure>
     </div>
   </div>
 </section>
 
-<section>
+<section class="features-section" id="features">
   <div class="wrap">
-    <h2>On your phone</h2>
-    <div class="phones">
-      <figure><img src="assets/img/phone-menu.jpg?v=3" alt="The Chess Havoc main menu" loading="lazy" width="720" height="1280"><figcaption>Main menu</figcaption></figure>
-      <figure><img src="assets/img/phone-game.jpg?v=3" alt="A bishop striking a knight on the board in a duel" loading="lazy" width="720" height="1280"><figcaption>Every capture is a duel</figcaption></figure>
-      <figure><img src="assets/img/phone-two-players.jpg?v=3" alt="An overhead board with controls at both ends for two players sitting opposite each other" loading="lazy" width="720" height="1280"><figcaption>Two players, one phone</figcaption></figure>
-      <figure><img src="assets/img/phone-lesson.jpg?v=3" alt="The first lesson, teaching how a pawn moves" loading="lazy" width="720" height="1280"><figcaption>Lessons</figcaption></figure>
-    </div>
+    <p class="eyebrow reveal">The game</p>
+    <h2 class="reveal">Real chess, real rules</h2>
+    <ul class="features">
+      <li class="reveal"><span class="num">01</span><h3>The full rules</h3><p>Castling, en passant, promotion, check and mate, and every kind of draw. Clocks with increments if you want them.</p></li>
+      <li class="reveal"><span class="num">02</span><h3>Six computer levels</h3><p>From Novice to Master, with hints and take-backs while you learn.</p></li>
+      <li class="reveal"><span class="num">03</span><h3>Two players, one phone</h3><p>Sit side by side, each with your own view of the board, or across the table with controls facing each of you.</p></li>
+      <li class="reveal"><span class="num">04</span><h3>Play a friend nearby</h3><p>Host a game on your Wi-Fi and share a six-character code. Android phones can also find games on the same network.</p></li>
+      <li class="reveal"><span class="num">05</span><h3>Fourteen lessons</h3><p>Learn how each piece moves and captures, one short lesson at a time, on the real board.</p></li>
+      <li class="reveal"><span class="num">06</span><h3>Review your games</h3><p>Every game is kept in your history. Replay it move by move and see where it turned.</p></li>
+      <li class="reveal"><span class="num">07</span><h3>Pieces you can read</h3><p>Symbol labels above the figures and a flat overhead view, for small screens and fast play.</p></li>
+      <li class="reveal"><span class="num">08</span><h3>Yours to tune</h3><p>Settings that show you what they do, separate volumes, a left-handed layout, reduced motion and colour-blind markers.</p></li>
+    </ul>
   </div>
 </section>
 
+<section class="phones-section" id="screens">
+  <div class="wrap">
+    <p class="eyebrow reveal">On your phone</p>
+    <h2 class="reveal">Made for a phone in your hand</h2>
+  </div>
+  <div class="phones" tabindex="0" role="group" aria-label="Screenshots of the game. Scroll sideways for more.">
+    <figure class="phone"><div class="device"><img src="assets/img/shot-01-duel.jpg?v=4" alt="A bishop striking a knight in Castle Hall" loading="lazy" width="540" height="960"></div><figcaption>Every capture is a duel</figcaption></figure>
+    <figure class="phone"><div class="device"><img src="assets/img/shot-02-shatter.jpg?v=4" alt="The knight and its horse shattering" loading="lazy" width="540" height="960"></div><figcaption>The loser shatters</figcaption></figure>
+    <figure class="phone"><div class="device"><img src="assets/img/shot-04-board.jpg?v=4" alt="A board position during a game" loading="lazy" width="540" height="960"></div><figcaption>The board in play</figcaption></figure>
+    <figure class="phone"><div class="device"><img src="assets/img/shot-05-menu.jpg?v=4" alt="The Chess Havoc main menu" loading="lazy" width="540" height="960"></div><figcaption>Main menu</figcaption></figure>
+    <figure class="phone"><div class="device"><img src="assets/img/shot-06-two-players.jpg?v=4" alt="An overhead board with controls at both ends for two players sitting opposite each other" loading="lazy" width="540" height="960"></div><figcaption>Two players, one phone</figcaption></figure>
+    <figure class="phone"><div class="device"><img src="assets/img/shot-07-lesson.jpg?v=4" alt="The first lesson, teaching how a pawn moves" loading="lazy" width="540" height="960"></div><figcaption>Lessons</figcaption></figure>
+    <figure class="phone"><div class="device"><img src="assets/img/shot-08-caldera.jpg?v=4" alt="The queen breaking a pawn in the Caldera set" loading="lazy" width="540" height="960"></div><figcaption>Caldera</figcaption></figure>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <img class="shield reveal" src="assets/img/logo-256.png?v=4" alt="" loading="lazy" width="96" height="96">
+    <h2 class="reveal">Play your first duel</h2>
+    <p class="reveal">Chess Havoc is free on Android. Everything you need to play chess is included.</p>
+    <div class="cta reveal">
+      <a class="btn btn-gold btn-store" href="https://play.google.com/store/apps/details?id=com.jerinjohnk.chesshavoc" rel="noopener">
+        <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M5 3.5v17a1 1 0 0 0 1.5.86l14.2-8.5a1 1 0 0 0 0-1.72L6.5 2.64A1 1 0 0 0 5 3.5z" fill="currentColor"/></svg>
+        <span><small>Get it on</small>Google Play</span>
+      </a>
+    </div>
+  </div>
+</section>
 </main>
+
 <footer class="site-footer">
   <div class="wrap">
     <span>Chess Havoc. Created by Jerin John K.</span>
@@ -119,8 +213,10 @@
       <a href="support.html">Support</a>
       <a href="privacy.html">Privacy policy</a>
       <a href="terms.html">Terms of use</a>
+      <a href="mailto:chesshavoc.support@gmail.com">Contact</a>
     </nav>
   </div>
 </footer>
+<script src="site.js?v=4" defer></script>
 </body>
 </html>
