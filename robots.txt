@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jerinjohnk.github.io/chess-havoc-site/sitemap.xml
